@@ -1,0 +1,15 @@
+C:\Users\Carrefour Valinhos\Documents\DESAFIO-DA-DIO\classes de um jogo\bin\Debug\net10.0\classes de um jogo.exe
+C:\Users\Carrefour Valinhos\Documents\DESAFIO-DA-DIO\classes de um jogo\bin\Debug\net10.0\classes de um jogo.deps.json
+C:\Users\Carrefour Valinhos\Documents\DESAFIO-DA-DIO\classes de um jogo\bin\Debug\net10.0\classes de um jogo.runtimeconfig.json
+C:\Users\Carrefour Valinhos\Documents\DESAFIO-DA-DIO\classes de um jogo\bin\Debug\net10.0\classes de um jogo.dll
+C:\Users\Carrefour Valinhos\Documents\DESAFIO-DA-DIO\classes de um jogo\bin\Debug\net10.0\classes de um jogo.pdb
+C:\Users\Carrefour Valinhos\Documents\DESAFIO-DA-DIO\classes de um jogo\obj\Debug\net10.0\classes de um jogo.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Carrefour Valinhos\Documents\DESAFIO-DA-DIO\classes de um jogo\obj\Debug\net10.0\classes de um jogo.AssemblyInfoInputs.cache
+C:\Users\Carrefour Valinhos\Documents\DESAFIO-DA-DIO\classes de um jogo\obj\Debug\net10.0\classes de um jogo.AssemblyInfo.cs
+C:\Users\Carrefour Valinhos\Documents\DESAFIO-DA-DIO\classes de um jogo\obj\Debug\net10.0\classes de um jogo.csproj.CoreCompileInputs.cache
+C:\Users\Carrefour Valinhos\Documents\DESAFIO-DA-DIO\classes de um jogo\obj\Debug\net10.0\classes de um jogo.sourcelink.json
+C:\Users\Carrefour Valinhos\Documents\DESAFIO-DA-DIO\classes de um jogo\obj\Debug\net10.0\classes de um jogo.dll
+C:\Users\Carrefour Valinhos\Documents\DESAFIO-DA-DIO\classes de um jogo\obj\Debug\net10.0\refint\classes de um jogo.dll
+C:\Users\Carrefour Valinhos\Documents\DESAFIO-DA-DIO\classes de um jogo\obj\Debug\net10.0\classes de um jogo.pdb
+C:\Users\Carrefour Valinhos\Documents\DESAFIO-DA-DIO\classes de um jogo\obj\Debug\net10.0\classes de um jogo.genruntimeconfig.cache
+C:\Users\Carrefour Valinhos\Documents\DESAFIO-DA-DIO\classes de um jogo\obj\Debug\net10.0\ref\classes de um jogo.dll
